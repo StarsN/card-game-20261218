@@ -1,0 +1,6 @@
+{
+  "name": "card-game-20261218",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node serve.ts", "check": "mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts" }
+}
